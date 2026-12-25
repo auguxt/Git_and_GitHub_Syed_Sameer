@@ -19,7 +19,13 @@ db = client["tutedude_db"]
 collection = db["students"]
 
 
-# Task 1: JSON API
+# To-Do frontend
+@app.route("/todo")
+def todo():
+    return render_template("todo.html")
+
+
+# JSON API
 @app.route("/api")
 def get_data():
     with open("data.json", "r") as file:
@@ -28,7 +34,7 @@ def get_data():
     return jsonify(data)
 
 
-# Task 2: Frontend form
+# Student registration form
 @app.route("/", methods=["GET", "POST"])
 def index():
 
