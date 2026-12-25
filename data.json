@@ -1,0 +1,18 @@
+[
+
+    {
+        "id": 1,
+        "name": "Sameer",
+        "course": "DevOps"
+    },
+    {
+        "id": 2,
+        "name": "John",
+        "course": "Cloud Computing"
+    },
+    {
+        "id": 3,
+        "name": "Alex",
+        "course": "Python"
+    }
+]
